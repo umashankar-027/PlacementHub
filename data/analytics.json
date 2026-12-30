@@ -1,0 +1,72 @@
+{
+  "highestSalary": 940000.0,
+  "source": "Campus Recruitment by Ben Roshan (Kaggle)",
+  "placed": 148,
+  "notPlaced": 67,
+  "medianSalary": 265000.0,
+  "byDegree": [
+    {
+      "total": 145,
+      "label": "Comm&Mgmt",
+      "placed": 102
+    },
+    {
+      "total": 11,
+      "label": "Others",
+      "placed": 5
+    },
+    {
+      "total": 59,
+      "label": "Sci&Tech",
+      "placed": 41
+    }
+  ],
+  "meanSalary": 288655.0,
+  "bySpecialisation": [
+    {
+      "total": 120,
+      "label": "Mkt&Fin",
+      "placed": 95
+    },
+    {
+      "total": 95,
+      "label": "Mkt&HR",
+      "placed": 53
+    }
+  ],
+  "reportedSalaryCount": 148,
+  "url": "https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement",
+  "byExperience": [
+    {
+      "total": 141,
+      "label": "No work experience",
+      "placed": 84
+    },
+    {
+      "total": 74,
+      "label": "Work experience",
+      "placed": 64
+    }
+  ],
+  "salaryBands": [
+    {
+      "count": 44,
+      "label": "Below 250k"
+    },
+    {
+      "count": 90,
+      "label": "250k–399k"
+    },
+    {
+      "count": 11,
+      "label": "400k–599k"
+    },
+    {
+      "count": 3,
+      "label": "600k+"
+    }
+  ],
+  "total": 215,
+  "placementRate": 68.84,
+  "file": "Placement_Data_Full_Class.csv"
+}
