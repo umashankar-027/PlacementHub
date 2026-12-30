@@ -5,6 +5,14 @@ A full-stack campus placement management workspace for students and placement co
 **Developer:** Umashankar S  
 **Stack:** React · Vite · Node.js · SQLite
 
+## Try the live demo
+
+[Open PlacementHub on mobile or desktop](https://placementhub-umashankar-demo.spryjoust64.chatgpt.site)
+
+The public browser demo starts with Principal or Student signup, requires explicit sign-in, and allows only the first Principal to create Placement Coordinator accounts. Test accounts and changes are isolated to the current page session and reset on refresh. Use made-up .invalid test emails; no real credentials or production records are collected.
+
+See [public-demo documentation and source](public-demo/README.md). The original full-stack local application remains below.
+
 ![PlacementHub login and registration](login-preview.png)
 
 ## Features
